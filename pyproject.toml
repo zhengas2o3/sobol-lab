@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sobol-lab"
+version = "0.1.0"
+description = "Variance-based global sensitivity analysis (Sobol indices) in pure Python: Saltelli design, Halton sampling, bootstrap CIs"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["sensitivity analysis", "sobol indices", "uncertainty quantification", "saltelli", "halton"]
+
+[project.scripts]
+sobol-lab = "sobol_lab.cli:main"
+
+[tool.setuptools]
+packages = ["sobol_lab"]
